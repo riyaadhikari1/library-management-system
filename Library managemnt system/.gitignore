@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+# Virtual environments
+venv/
+env/
+# IDEs
+.vscode/
+.idea/

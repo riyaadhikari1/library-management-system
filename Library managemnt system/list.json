@@ -1,0 +1,318 @@
+[
+    {
+        "title": "Ulysses",
+        "author": "James Joyce",
+        "year": 1922,
+        "country": "Irish",
+        "language": "English"
+    },
+    {
+        "title": "In Search of Lost Time",
+        "author": "Marcel Proust",
+        "year": 1913,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "year": 1925,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J. D. Salinger",
+        "year": 1951,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "One Hundred Years of Solitude",
+        "author": "Gabriel Garc\u00eda M\u00e1rquez",
+        "year": 1967,
+        "country": "Colombian",
+        "language": "Spanish"
+    },
+    {
+        "title": "Nineteen Eighty Four",
+        "author": "George Orwell",
+        "year": 1949,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Moby-Dick",
+        "author": "Herman Melville",
+        "year": 1851,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Don Quixote",
+        "author": "Miguel de Cervantes",
+        "year": 1605,
+        "country": "Spanish",
+        "language": "Spanish"
+    },
+    {
+        "title": "The Sound and the Fury",
+        "author": "William Faulkner",
+        "year": 1929,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Anna Karenina",
+        "author": "Leo Tolstoy",
+        "year": 1877,
+        "country": "Russian",
+        "language": "Russian"
+    },
+    {
+        "title": "The Brothers Karamazov",
+        "author": "Fyodor Dostoevsky",
+        "year": 1880,
+        "country": "Russian",
+        "language": "Russian"
+    },
+    {
+        "title": "Crime and Punishment",
+        "author": "Fyodor Dostoevsky",
+        "year": 1866,
+        "country": "Russian",
+        "language": "Russian"
+    },
+    {
+        "title": "War and Peace",
+        "author": "Leo Tolstoy",
+        "year": 1869,
+        "country": "Russian",
+        "language": "Russian"
+    },
+    {
+        "title": "The Odyssey",
+        "author": "Homer",
+        "year": -800,
+        "country": "Greek",
+        "language": "Greek"
+    },
+    {
+        "title": "The Iliad",
+        "author": "Homer",
+        "year": -750,
+        "country": "Greek",
+        "language": "Greek"
+    },
+    {
+        "title": "The Divine Comedy",
+        "author": "Dante Alighieri",
+        "year": 1320,
+        "country": "Italian",
+        "language": "Italian"
+    },
+    {
+        "title": "The Picture of Dorian Gray",
+        "author": "Oscar Wilde",
+        "year": 1890,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Brave New World",
+        "author": "Aldous Huxley",
+        "year": 1932,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "year": 1953,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "The Grapes of Wrath",
+        "author": "John Steinbeck",
+        "year": 1939,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "The Stranger",
+        "author": "Albert Camus",
+        "year": 1942,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "Madame Bovary",
+        "author": "Gustave Flaubert",
+        "year": 1857,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "Adventures of Huckleberry Finn",
+        "author": "Mark Twain",
+        "year": 1884,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "The Magic Mountain",
+        "author": "Thomas Mann",
+        "year": 1924,
+        "country": "German",
+        "language": "German"
+    },
+    {
+        "title": "To the Lighthouse",
+        "author": "Virginia Woolf",
+        "year": 1927,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Jane Eyre",
+        "author": "Charlotte Bront\u00eb",
+        "year": 1847,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Middlemarch",
+        "author": "George Eliot",
+        "year": 1871,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Heart of Darkness",
+        "author": "Joseph Conrad",
+        "year": 1899,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Alice's Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "year": 1865,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "The Master and Margarita",
+        "author": "Mikhail Bulgakov",
+        "year": 1967,
+        "country": "Russian",
+        "language": "Russian"
+    },
+    {
+        "title": "Catch-22",
+        "author": "Joseph Heller",
+        "year": 1961,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Invisible Man",
+        "author": "Ralph Ellison",
+        "year": 1952,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Mrs. Dalloway",
+        "author": "Virginia Woolf",
+        "year": 1925,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Les Mis\u00e9rables",
+        "author": "Victor Hugo",
+        "year": 1862,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "Great Expectations",
+        "author": "Charles Dickens",
+        "year": 1860,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "The Red and the Black",
+        "author": "Stendhal",
+        "year": 1830,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "On the Road",
+        "author": "Jack Kerouac",
+        "year": 1957,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Frankenstein",
+        "author": "Mary Shelley",
+        "year": 1818,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "The Little Prince",
+        "author": "Antoine de Saint-Exup\u00e9ry",
+        "year": 1943,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "Absalom, Absalom!",
+        "author": "William Faulkner",
+        "year": 1936,
+        "country": "American",
+        "language": "English"
+    },
+    {
+        "title": "Fictions",
+        "author": "Jorge Luis Borges",
+        "year": 1944,
+        "country": "Argentinian",
+        "language": "Spanish"
+    },
+    {
+        "title": "The Trial",
+        "author": "Franz Kafka",
+        "year": 1925,
+        "country": "Austrian",
+        "language": "German"
+    },
+    {
+        "title": "Journey to the End of The Night",
+        "author": "Louis-Ferdinand C\u00e9line",
+        "year": 1932,
+        "country": "French",
+        "language": "French"
+    },
+    {
+        "title": "David Copperfield",
+        "author": "Charles Dickens",
+        "year": 1849,
+        "country": "British",
+        "language": "English"
+    },
+    {
+        "title": "Lord of the Flies",
+        "author": "William Golding",
+        "year": 1954,
+        "country": "British",
+        "language": "English",
+        "issued": true
+    }
+]
